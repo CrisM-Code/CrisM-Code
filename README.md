@@ -2,7 +2,7 @@
  My name is Cris Mecea and I  am a Computer Science Student at Waynesburg University
 
 - 🔭 I am currently working on a Malware Analysis tool for files
-- 🌱I 'm currently learning about Ethical Hacking and SOC Triage
+- 🌱I 'm currently learning about Ethical Hacking and OpenClaw AI Integrations
 - ⚡Fun Fact: I am part of the Clay Shooting Team at Waynesburg University
 
 <!--
